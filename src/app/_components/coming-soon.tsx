@@ -24,7 +24,7 @@ export function ComingSoon({ as: Heading = "h2", className }: ComingSoonProps) {
         {COMING_SOON.map((game) => (
           <li
             key={game.slug}
-            className="bg-night-raised ring-night-line flex items-center gap-5 rounded-3xl p-6 ring-1"
+            className="bg-night-raised ring-night-line flex items-start gap-5 rounded-3xl p-6 ring-1"
           >
             <img
               src={game.icon.src}
