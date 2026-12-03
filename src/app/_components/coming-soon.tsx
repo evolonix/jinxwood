@@ -36,7 +36,9 @@ export function ComingSoon({ as: Heading = "h2", className }: ComingSoonProps) {
               className="h-20 w-20 shrink-0 rounded-[22%] shadow-lg ring-1 ring-white/10"
             />
             <div className="min-w-0">
-              <Name className="text-xl sm:text-2xl">{game.name}</Name>
+              <Name className="text-xl text-balance sm:text-2xl">
+                <NameText name={game.name} />
+              </Name>
               <p className="text-parchment-muted mt-1">{game.line}</p>
               <p className="text-ember mt-2 text-sm font-semibold tracking-wide uppercase">
                 Coming soon
@@ -46,5 +48,18 @@ export function ComingSoon({ as: Heading = "h2", className }: ComingSoonProps) {
         ))}
       </ul>
     </section>
+  );
+}
+
+/** A game's name, with what follows the colon ("Six-Card", "Two-Handed") kept
+ *  on one line, so a narrow tile never breaks it at its hyphen. */
+function NameText({ name }: { name: string }) {
+  const at = name.indexOf(": ");
+  if (at < 0) return name;
+  return (
+    <>
+      {name.slice(0, at + 1)}{" "}
+      <span className="whitespace-nowrap">{name.slice(at + 2)}</span>
+    </>
   );
 }

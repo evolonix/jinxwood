@@ -176,9 +176,11 @@ export interface UpcomingGame {
 }
 
 /**
- * The games shown as coming soon, in the order they are expected. Each has no
- * page, price or store link of its own until it is released and moves to
- * GAMES. Icons: npm run build:coming-soon copies them from the game repos.
+ * The games shown as coming soon: the two being built first, then the six
+ * planned ones in no settled order. Each has no page, price or store link of
+ * its own until it is released and moves to GAMES. Icons: npm run
+ * build:coming-soon copies them from the game repos (for a planned game, the
+ * first bake of its icon idea).
  */
 export const COMING_SOON: readonly UpcomingGame[] = [
   {
@@ -198,6 +200,72 @@ export const COMING_SOON: readonly UpcomingGame[] = [
     line: "Match the pile, play an eight, call the suit.",
     icon: {
       src: "/media/crazy-eights/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+  {
+    slug: "cribbage",
+    name: "Cribbage: Two-Handed",
+    line: "Fifteens, pegs and the race to 121.",
+    icon: {
+      src: "/media/cribbage/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+  {
+    slug: "golf",
+    name: "Golf: Six-Card",
+    line: "Swap, flip and keep your score low.",
+    icon: {
+      src: "/media/golf/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+  {
+    slug: "war",
+    name: "War: The Card Game",
+    line: "Flip a card, win the battle, take the deck.",
+    icon: {
+      src: "/media/war/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+  {
+    slug: "rummy-500",
+    name: "Rummy 500: Classic",
+    line: "Meld, lay off and race to 500.",
+    icon: {
+      src: "/media/rummy-500/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+  {
+    slug: "canasta",
+    name: "Canasta: Two-Handed",
+    line: "Build canastas, freeze the pile, go out first.",
+    icon: {
+      src: "/media/canasta/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+  {
+    slug: "go-fish",
+    name: "Go Fish: Classic",
+    line: "Ask for a rank, make books, go fish.",
+    icon: {
+      src: "/media/go-fish/img/app-icon.webp",
       width: 512,
       height: 512,
       alt: "",
