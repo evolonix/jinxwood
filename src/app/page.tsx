@@ -1,4 +1,5 @@
 import { Button } from "./_components/button";
+import { ComingSoon } from "./_components/coming-soon";
 import { Eyebrow } from "./_components/eyebrow";
 import { GameCard } from "./_components/game-card";
 import { Hero } from "./_components/hero";
@@ -44,6 +45,7 @@ export default function Home() {
             <GameCard key={game.slug} game={game} />
           ))}
         </div>
+        <ComingSoon as="h3" className="mt-12" />
       </Section>
 
       <section id="studio" className="border-night-line bg-night-deep border-y">
