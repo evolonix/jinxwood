@@ -166,6 +166,45 @@ export const GAMES: readonly Game[] = [
   },
 ];
 
+/** A game on its way: named and shown with its icon, with nothing to buy yet. */
+export interface UpcomingGame {
+  slug: string;
+  name: string;
+  /** One line about the game, as the games' own "More from Jinxwood Games" says it. */
+  line: string;
+  icon: GameImage;
+}
+
+/**
+ * The games shown as coming soon, in the order they are expected. Each has no
+ * page, price or store link of its own until it is released and moves to
+ * GAMES. Icons: npm run build:coming-soon copies them from the game repos.
+ */
+export const COMING_SOON: readonly UpcomingGame[] = [
+  {
+    slug: "gin-rummy",
+    name: "Gin Rummy: Classic",
+    line: "Melds, knocks and the perfect gin.",
+    icon: {
+      src: "/media/gin-rummy/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+  {
+    slug: "crazy-eights",
+    name: "Crazy Eights: Classic",
+    line: "Match the pile, play an eight, call the suit.",
+    icon: {
+      src: "/media/crazy-eights/img/app-icon.webp",
+      width: 512,
+      height: 512,
+      alt: "",
+    },
+  },
+];
+
 export const PALETTE = [
   {
     name: "Enchanted Night",
