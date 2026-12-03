@@ -6,7 +6,8 @@
 //   <games dir>/<repo>/Assets/Icons/icon-1024.png  ->  public/media/<slug>/img/app-icon.webp
 //
 // A game that is only a plan so far has no app yet; its icon is the first bake
-// of its icon idea, <repo>/Docs/icon-idea.png, until the game has its own.
+// of its icon idea, <repo>/Docs/icon-idea.png, until the game has its own
+// (Golf's is the reworked grid in Docs/icon-idea-2.png).
 //
 // The game repos are expected beside this one; set GAMES_DIR to the folder
 // that holds them if they live elsewhere. The outputs are committed, so CI
@@ -32,7 +33,7 @@ const GAMES = [
   { slug: "gin-rummy", repo: "gin-rummy", icon: APP_ICON },
   { slug: "crazy-eights", repo: "crazy-eights", icon: APP_ICON },
   { slug: "cribbage", repo: "cribbage", icon: ICON_IDEA },
-  { slug: "golf", repo: "golf", icon: ICON_IDEA },
+  { slug: "golf", repo: "golf", icon: join("Docs", "icon-idea-2.png") },
   { slug: "war", repo: "war", icon: ICON_IDEA },
   { slug: "rummy-500", repo: "rummy-500", icon: ICON_IDEA },
   { slug: "canasta", repo: "canasta", icon: ICON_IDEA },
