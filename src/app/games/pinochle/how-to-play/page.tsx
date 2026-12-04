@@ -51,11 +51,11 @@ const SECTIONS = [
   {
     id: "phase-one",
     nav: "Phase one",
-    title: "Phase one — while the stock lasts",
+    title: "Phase one: while the stock lasts",
   },
   { id: "melding", nav: "Melding", title: "Melding and what melds are worth" },
   { id: "the-dix", nav: "The dix", title: "The dix" },
-  { id: "phase-two", nav: "Phase two", title: "Phase two — the playoff" },
+  { id: "phase-two", nav: "Phase two", title: "Phase two: the playoff" },
   { id: "scoring", nav: "Scoring", title: "Counting the tricks" },
   { id: "winning", nav: "Winning", title: "Winning the game" },
   { id: "strategy", nav: "Strategy", title: "Six tips for a stronger game" },
@@ -144,7 +144,7 @@ export default function HowToPlay() {
           </h1>
           <p className="text-parchment-muted mt-5 max-w-2xl text-lg">
             Pinochle for two players is a complete game in its own right, not a
-            cut-down version of the partnership one — one 48-card deck, twelve
+            cut-down version of the partnership one: one 48-card deck, twelve
             cards each, and a stock you draw from until it runs dry. Here is the
             whole ruleset: the deal, the melds and what they score, the dix, the
             playoff after the stock is gone, and the race to 1,000.
@@ -273,14 +273,14 @@ export default function HowToPlay() {
                 Pinochle has its own deck: 48 cards, two copies each of the ace,
                 ten, king, queen, jack and nine in every suit. Nothing below a
                 nine is used. Away from a screen you can build one from two
-                ordinary 52-card decks — pull those six ranks in all four suits
+                ordinary 52-card decks. Pull those six ranks in all four suits
                 from both decks and shuffle the 48 together.
               </p>
               <RankStrip />
               <p>
                 That ranking is the first thing to catch a new player out: the
                 ten is not a low card. It sits second, above the king, beaten
-                only by the ace — and it is worth ten points to whoever captures
+                only by the ace, and it is worth ten points to whoever captures
                 it.
               </p>
               <ul className="list-disc space-y-2 pl-5">
@@ -299,7 +299,7 @@ export default function HowToPlay() {
             <RuleSection {...section("the-deal")}>
               <p>
                 Cut for the first deal; after that it alternates. The dealer
-                gives each player twelve cards — three rounds of four at a time,
+                gives each player twelve cards, three rounds of four at a time,
                 non-dealer first. The next card off the pile is turned face up:
                 its suit is <strong>trump</strong> for the whole deal. The
                 remaining 23 cards go face down across it and form the{" "}
@@ -307,9 +307,9 @@ export default function HowToPlay() {
               </p>
               <p>
                 The non-dealer leads the first trick. And if the card turned for
-                trump happens to be the nine of trump — the{" "}
-                <AppLink href="#the-dix">dix</AppLink> — the dealer scores 10
-                for it straight away, before a card is played.
+                trump happens to be the nine of trump, the{" "}
+                <AppLink href="#the-dix">dix</AppLink>, the dealer scores 10 for
+                it straight away, before a card is played.
               </p>
             </RuleSection>
 
@@ -322,7 +322,7 @@ export default function HowToPlay() {
               <p>
                 The trick goes to the higher card of the suit led, unless a
                 trump beats it. A card of any other suit cannot win, however
-                high — and if both cards are identical, the leader wins.
+                high. And if both cards are identical, the leader wins.
               </p>
               <p>After each trick, three things happen in order:</p>
               <ol className="list-decimal space-y-2 pl-5 marker:font-semibold">
@@ -340,7 +340,7 @@ export default function HowToPlay() {
                 The last replenishment has a flourish: the final stock card is
                 turned face up for both players to see as the trick winner takes
                 it, and the loser takes the trump card lying on the table. From
-                that point each of you knows one card in the other&apos;s hand —
+                that point each of you knows one card in the other&apos;s hand,
                 and the stock is gone.
               </p>
             </RuleSection>
@@ -361,8 +361,8 @@ export default function HowToPlay() {
                 </li>
                 <li>
                   At least one card of the meld must come{" "}
-                  <strong>fresh from your hand</strong> — you cannot assemble
-                  one entirely from cards already on the table.
+                  <strong>fresh from your hand</strong>. You cannot assemble one
+                  entirely from cards already on the table.
                 </li>
                 <li>
                   A card already melded may join a new meld only in a{" "}
@@ -376,7 +376,7 @@ export default function HowToPlay() {
               <p>
                 Classes exist only for that third rule. The queen of spades in a
                 marriage can go on to make a pinochle (class A to class C) and
-                then join the sixty queens (class B) — three scores from one
+                then join the sixty queens (class B), three scores from one
                 card. What she cannot do is make a second marriage.
               </p>
               <p>
@@ -387,7 +387,7 @@ export default function HowToPlay() {
 
             <RuleSection {...section("the-dix")}>
               <p>
-                The dix — say <em>deece</em> — is the nine of trump, and it is
+                The dix, say <em>deece</em>, is the nine of trump, and it is
                 worth 10. It behaves unlike any other meld:
               </p>
               <ul className="list-disc space-y-2 pl-5">
@@ -401,8 +401,8 @@ export default function HowToPlay() {
                   and score 10. You get the better card; the table keeps a nine.
                 </li>
                 <li>
-                  Once a dix is the card on the table — turned there, or already
-                  swapped in — there is nothing left to trade for. A second dix
+                  Once a dix is the card on the table, turned there, or already
+                  swapped in, there is nothing left to trade for. A second dix
                   is simply shown for its 10 and stays in your hand.
                 </li>
                 <li>
@@ -416,7 +416,7 @@ export default function HowToPlay() {
             <RuleSection {...section("phase-two")}>
               <p>
                 When the stock is exhausted, melding is over. Every melded card
-                returns to its owner&apos;s hand and you each hold twelve — a
+                returns to its owner&apos;s hand and you each hold twelve, a
                 known quantity, much of it already seen.
               </p>
               <p>Now the rules bite. On each trick you must, in this order:</p>
@@ -424,15 +424,15 @@ export default function HowToPlay() {
                 <li>follow the suit led, if you hold it;</li>
                 <li>
                   when <strong>trump</strong> is led, play a higher trump if you
-                  have one — you must try to win;
+                  have one: you must try to win;
                 </li>
                 <li>trump the trick if you cannot follow suit;</li>
                 <li>and only if you can do none of those, play anything.</li>
               </ul>
               <p>
-                In a plain suit you are never forced to overtake — following
-                suit is enough. Only trump obliges you to head the trick. The
-                winner of the very last trick scores an extra 10.
+                In a plain suit you are never forced to overtake. Following suit
+                is enough. Only trump obliges you to head the trick. The winner
+                of the very last trick scores an extra 10.
               </p>
             </RuleSection>
 
@@ -475,12 +475,12 @@ export default function HowToPlay() {
                 tricks are counted on the spot. Right, and you win the match
                 immediately. Wrong, and you lose it. Cards you have captured are
                 yours, so a player who counts carefully can end the game a trick
-                early — and a player who guesses can hand it away.
+                early, and a player who guesses can hand it away.
               </p>
               <p>
                 If neither of you declares and you both cross 1,000 in the same
                 deal, nobody wins on the raw total. The target climbs to 1,250
-                and play goes on — then 1,500, and so on, until one of you is
+                and play goes on, then 1,500, and so on, until one of you is
                 alone above the line.
               </p>
             </RuleSection>
@@ -522,9 +522,9 @@ export default function HowToPlay() {
               <p className="mt-4 text-sm text-parchment-muted">
                 Learning it at the table is easier with a referee. {APP.name}{" "}
                 highlights the cards you may legally play, lists the melds you
-                can lay down, and does every count above for you —{" "}
+                can lay down, and does every count above for you.{" "}
                 <AppLink to={{ pathname: route(), hash: "#features" }}>
-                  see what else it does
+                  See what else it does
                 </AppLink>{" "}
                 or ask a rules question on the{" "}
                 <AppLink to={route("/support")}>support page</AppLink>.

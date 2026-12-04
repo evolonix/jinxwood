@@ -141,7 +141,7 @@ export default function Support() {
     ];
     const href =
       `mailto:${SUPPORT.email}` +
-      `?subject=${encodeURIComponent(`[Pinochle] ${topic} — ${name}`)}` +
+      `?subject=${encodeURIComponent(`[Pinochle] ${topic}: ${name}`)}` +
       `&body=${encodeURIComponent(lines.join("\n"))}`;
 
     setStatus("sent");
@@ -162,7 +162,7 @@ export default function Support() {
         <h1 className="mt-3 text-4xl sm:text-5xl">Need a hand?</h1>
         <p className="mt-4 max-w-2xl text-lg text-parchment-muted">
           Found a bug, hit a snag in an online match, or think a rule is being
-          scored wrong? Tell us about it — {APP.name} comes from a small studio,
+          scored wrong? Tell us about it. {APP.name} comes from a small studio,
           and every note is read. Most get a reply {SUPPORT.responseTime}.
         </p>
 
@@ -326,7 +326,7 @@ export default function Support() {
                         and scroll-padding-top for the sticky bars (index.css),
                         including the reduced-motion opt-out. */}
                     <AppLink href="#common-questions">common questions</AppLink>{" "}
-                    below — many are covered.
+                    below. Many are covered.
                   </li>
                   <li>Note your device and the app version.</li>
                   <li>

@@ -22,7 +22,7 @@ export function GameFooter() {
             {APP.name}. No ads &middot; no tracking &middot; nothing collected.
           </p>
           <p className="text-xs">
-            Pinochle is a trick-taking card game — no wagering, no stakes.
+            Pinochle is a trick-taking card game. No wagering, no stakes.
           </p>
         </div>
         <nav
