@@ -106,16 +106,16 @@ export const HERO = {
   subhead: `Three computer opponents, a free Daily Deal, and a guided first game that teaches you as you play. On ${PLATFORM_LIST}.`,
   trust: [
     "Free to try for 14 days",
-    "One purchase — no subscription, no ads",
+    "One purchase, no subscription, no ads",
     "Never played? The first game teaches you",
   ],
 } as const;
 
 export const DESCRIPTION: string[] = [
-  "Pinochle brings the classic two-handed card duel to your table — the classic rules, a beautiful minimal deck, and opponents that put up a real fight. Play it upright on iPhone, your hand right under your thumb, or turn it sideways.",
-  `Try the whole game free for 14 days. After that, one purchase unlocks it for good — on your ${PLATFORM_LIST}. No subscription. And the Daily Deal stays free, every day, either way.`,
+  "Pinochle brings the classic two-handed card duel to your table: the classic rules, a beautiful minimal deck, and opponents that put up a real fight. Play it upright on iPhone, your hand right under your thumb, or turn it sideways.",
+  `Try the whole game free for 14 days. After that, one purchase unlocks it for good, on your ${PLATFORM_LIST}. No subscription. And the Daily Deal stays free, every day, either way.`,
   "Play a quick single deal or the full race to 1,000 with declare-out. Draw from the stock, time your melds, and squeeze every counter out of the playoff, where following suit is the law and every trick matters.",
-  "New to Pinochle? A guided first game walks you through a real deal — the trump, your first trick, your first meld, the playoff — one short tip at a time.",
+  "New to Pinochle? A guided first game walks you through a real deal one short tip at a time: the trump, your first trick, your first meld, the playoff.",
 ];
 
 /* -- What's new ----------------------------------------------------------- */
@@ -190,7 +190,7 @@ export const DOWNLOAD_FAQS: Faq[] = [
         {
           question: "Does my purchase work on both iPhone and Android?",
           answer:
-            "No — the App Store and Google Play sell separately, so an unlock bought on one doesn't carry to the other. Within each, one purchase covers all your devices, and the Daily Deal and the guided first game are free on both.",
+            "No, the App Store and Google Play sell separately, so an unlock bought on one doesn't carry to the other. Within each, one purchase covers all your devices, and the Daily Deal and the guided first game are free on both.",
         },
       ]
     : [
@@ -267,7 +267,7 @@ export interface Feature {
 export const FEATURES: Feature[] = [
   {
     title: "Classic two-handed rules",
-    body: "The full classic ruleset — flushes, marriages, pinochles, the dix, and declaring out. Nothing simplified away.",
+    body: "The full classic ruleset: flushes, marriages, pinochles, the dix, and declaring out. Nothing simplified away.",
     icon: "cards",
   },
   {
@@ -324,22 +324,22 @@ export interface Rule {
 export const RULES: Rule[] = [
   {
     heading: "The cards",
-    body: "48 cards: two copies of A, 10, K, Q, J and 9 in each suit. They rank in that order — the 10 beats everything but the ace.",
+    body: "48 cards: two copies of A, 10, K, Q, J and 9 in each suit. They rank in that order. The 10 beats everything but the ace.",
   },
   {
     heading: "The deal",
     body: "Each player gets 12 cards. The next card is turned face up: its suit is trump for the whole deal. The remaining cards form the stock.",
   },
   {
-    heading: "Phase one — while the stock lasts",
+    heading: "Phase one: while the stock lasts",
     body: "Play any card; you need not follow suit yet. The higher card of the suit led wins unless a trump beats it. After each trick the winner may lay down one meld, then both players draw back up to twelve.",
   },
   {
     heading: "Melding",
-    body: "Melds score immediately and stay face up — those cards can still be played to tricks. One meld per trick won, and at least one card must come fresh from your hand.",
+    body: "Melds score immediately and stay face up. Those cards can still be played to tricks. One meld per trick won, and at least one card must come fresh from your hand.",
   },
   {
-    heading: "Phase two — the playoff",
+    heading: "Phase two: the playoff",
     body: "Once the stock runs out, you must follow suit, trump if you can't, and beat a trump lead if you're able. Every point card now matters as you play out your final twelve.",
   },
   {
@@ -461,7 +461,7 @@ export const RANK_ORDER = ["A", "10", "K", "Q", "J", "9"] as const;
 /** The at-a-glance table at the top of /how-to-play. */
 export const RULES_FACTS: { term: string; value: string }[] = [
   { term: "Players", value: "2" },
-  { term: "Deck", value: "48 cards — A 10 K Q J 9, twice in each suit" },
+  { term: "Deck", value: "48 cards: A 10 K Q J 9, twice in each suit" },
   { term: "Dealt", value: "12 cards each; the next card turned for trump" },
   {
     term: "Trick points per deal",
@@ -479,7 +479,7 @@ export interface Tip {
 export const RULES_TIPS: Tip[] = [
   {
     heading: "Trump is currency, not treasure",
-    body: "There are only 12 trumps in the deck and you will see most of them. Spending a low trump to steal a trick in phase one buys you a meld and a draw; hoarding trump you never play wins nothing. The exception is the five cards of a flush — never break those up for a single trick.",
+    body: "There are only 12 trumps in the deck and you will see most of them. Spending a low trump to steal a trick in phase one buys you a meld and a draw; hoarding trump you never play wins nothing. The exception is the five cards of a flush. Never break those up for a single trick.",
   },
   {
     heading: "Respect the ten",
@@ -487,15 +487,15 @@ export const RULES_TIPS: Tip[] = [
   },
   {
     heading: "Melded cards are still your hand",
-    body: "A meld on the table is only borrowed — those cards come back for phase two, and in the meantime you may have to play one to a trick. Before you break up a marriage to win a trick, count what phase two will cost you.",
+    body: "A meld on the table is only borrowed. Those cards come back for phase two, and in the meantime you may have to play one to a trick. Before you break up a marriage to win a trick, count what phase two will cost you.",
   },
   {
     heading: "Meld small early, big late",
-    body: "Melds score the instant they hit the table, so there is no reward for waiting — except that laying down a marriage now may cost you the flush later. Take the cheap 20 early when your hand is unformed, and hold cards that are one draw from a flush or an around.",
+    body: "Melds score the instant they hit the table, so there is no reward for waiting, except that laying down a marriage now may cost you the flush later. Take the cheap 20 early when your hand is unformed, and hold cards that are one draw from a flush or an around.",
   },
   {
     heading: "Throw nines, not counters",
-    body: "In phase one you never have to follow suit, so a trick you do not want costs you nothing but the card you throw. Nines are worth zero — feed them to your opponent's aces and keep every counter for the tricks you intend to win.",
+    body: "In phase one you never have to follow suit, so a trick you do not want costs you nothing but the card you throw. Nines are worth zero. Feed them to your opponent's aces and keep every counter for the tricks you intend to win.",
   },
   {
     heading: "Play the last tricks of phase one for phase two",
@@ -507,7 +507,7 @@ export const RULES_FAQS: Faq[] = [
   {
     question: "Can you play pinochle with only 2 players?",
     answer:
-      "Yes — two-handed pinochle is a classic form of the game, and it is a genuine duel rather than a cut-down version of the four-player partnership game. One 48-card pinochle deck, 12 cards each, and a stock you draw from until it runs out.",
+      "Yes, two-handed pinochle is a classic form of the game, and it is a genuine duel rather than a cut-down version of the four-player partnership game. One 48-card pinochle deck, 12 cards each, and a stock you draw from until it runs out.",
   },
   {
     question: "How many cards are in a pinochle deck?",
@@ -517,17 +517,17 @@ export const RULES_FAQS: Faq[] = [
   {
     question: "What beats what in pinochle?",
     answer:
-      "Ace, ten, king, queen, jack, nine — high to low. The ten is the surprise: it outranks the king and is beaten only by the ace. Any trump beats any plain-suit card, and when two identical cards meet, the one played first wins the trick.",
+      "Ace, ten, king, queen, jack, nine, high to low. The ten is the surprise: it outranks the king and is beaten only by the ace. Any trump beats any plain-suit card, and when two identical cards meet, the one played first wins the trick.",
   },
   {
     question: "Do you have to follow suit in two-handed pinochle?",
     answer:
-      "Not while the stock lasts — in phase one you may play any card in your hand. Once the stock is exhausted the rules tighten: you must follow suit, you must trump when you cannot follow, and when trump is led you must beat it if you can.",
+      "Not while the stock lasts. In phase one you may play any card in your hand. Once the stock is exhausted the rules tighten: you must follow suit, you must trump when you cannot follow, and when trump is led you must beat it if you can.",
   },
   {
     question: "What is a pinochle?",
     answer:
-      "The meld that gives the game its name: the queen of spades together with the jack of diamonds, worth 40. Holding both queens of spades and both jacks of diamonds is a double pinochle — 300 points, and the biggest meld in the game.",
+      "The meld that gives the game its name: the queen of spades together with the jack of diamonds, worth 40. Holding both queens of spades and both jacks of diamonds is a double pinochle, 300 points, and the biggest meld in the game.",
   },
   {
     question: "What is the dix in pinochle?",
@@ -537,7 +537,7 @@ export const RULES_FAQS: Faq[] = [
   {
     question: "How many points do you need to win at pinochle?",
     answer:
-      "The standard game is a race to 1,000 across as many deals as it takes, with 250 trick points on the table each deal, plus melds. A single deal on its own is a perfectly good short game — the higher total after one deal wins.",
+      "The standard game is a race to 1,000 across as many deals as it takes, with 250 trick points on the table each deal, plus melds. A single deal on its own is a perfectly good short game. The higher total after one deal wins.",
   },
   {
     question: "How long does a game of two-handed pinochle take?",
@@ -805,12 +805,12 @@ export const SUPPORT_FAQS: Faq[] = [
   {
     question: "My online match won't start or won't find an opponent.",
     answer:
-      "Online play runs on Apple's Game Center. Open Settings › Game Center and make sure you're signed in and that multiplayer isn't restricted under Screen Time, then try the match again. Quick match needs another player looking at the same time — if nobody turns up, invite a friend instead.",
+      "Online play runs on Apple's Game Center. Open Settings › Game Center and make sure you're signed in and that multiplayer isn't restricted under Screen Time, then try the match again. Quick match needs another player looking at the same time. If nobody turns up, invite a friend instead.",
   },
   {
     question: "SharePlay isn't offered on my FaceTime call.",
     answer:
-      "Start the FaceTime call first, then open Pinochle and start the match — SharePlay appears once the call is already active. Everyone on the call needs the app installed and up to date, on iPhone, iPad, or Mac. SharePlay isn't available on Apple TV.",
+      "Start the FaceTime call first, then open Pinochle and start the match. SharePlay appears once the call is already active. Everyone on the call needs the app installed and up to date, on iPhone, iPad, or Mac. SharePlay isn't available on Apple TV.",
   },
   {
     question: "My achievements or leaderboard scores are missing.",
@@ -820,7 +820,7 @@ export const SUPPORT_FAQS: Faq[] = [
   {
     question: "Does my progress carry between devices?",
     answer:
-      "Match progress and settings are stored on the device itself — nothing is collected or synced by the developer. Your Game Center record (wins, streaks, best deal and meld) does follow your Apple Account across devices.",
+      "Match progress and settings are stored on the device itself. Nothing is collected or synced by the developer. Your Game Center record (wins, streaks, best deal and meld) does follow your Apple Account across devices.",
   },
   {
     question: "The game wouldn't let me play a card.",
@@ -836,17 +836,17 @@ export const SUPPORT_FAQS: Faq[] = [
   {
     question: "What happens when my free trial ends?",
     answer:
-      "The Daily Deal and the guided first game stay free, every day, for good — and a match you'd already started can always be finished. Single deals and Race to 1,000 against the computer, and online play, need the one-time unlock. Bought it on another device? Restore Purchases, on the unlock screen and in Settings, brings it back.",
+      "The Daily Deal and the guided first game stay free, every day, for good, and a match you'd already started can always be finished. Single deals and Race to 1,000 against the computer, and online play, need the one-time unlock. Bought it on another device? Restore Purchases, on the unlock screen and in Settings, brings it back.",
   },
   {
     question: "How do streak freezes work?",
     answer:
-      "Every 7 days in a row of the Daily Deal earns a streak freeze, and you can hold two. Miss a day and a freeze covers it the next time you play, so the streak carries on (the frozen day shows in ice blue on the home screen). Miss more days than you have freezes and the streak starts over — but you keep the freezes.",
+      "Every 7 days in a row of the Daily Deal earns a streak freeze, and you can hold two. Miss a day and a freeze covers it the next time you play, so the streak carries on (the frozen day shows in ice blue on the home screen). Miss more days than you have freezes and the streak starts over, but you keep the freezes.",
   },
   {
     question: "How do I turn the daily reminder on or off?",
     answer:
-      "In Settings, under Play, switch Daily reminder on or off. It comes once a day around the time you usually play and stops by itself if you haven't opened the app for three days. If it won't switch on, notifications for Pinochle are off in your device's Settings › Notifications. It's a local notification — nothing is sent anywhere. " +
+      "In Settings, under Play, switch Daily reminder on or off. It comes once a day around the time you usually play and stops by itself if you haven't opened the app for three days. If it won't switch on, notifications for Pinochle are off in your device's Settings › Notifications. It's a local notification. Nothing is sent anywhere. " +
       (PLAY.live ? "(Not on Apple TV or Android TV.)" : "(Not on Apple TV.)"),
   },
   {
@@ -857,12 +857,12 @@ export const SUPPORT_FAQS: Faq[] = [
   {
     question: "Where does the Daily Deal's target score come from?",
     answer:
-      "It's what Ace, the Hard computer, scores playing your seat on the same cards, worked out on your device — so everyone gets the same target. Match or beat it for gold; 85% of it or more is silver, 70% or more bronze.",
+      "It's what Ace, the Hard computer, scores playing your seat on the same cards, worked out on your device, so everyone gets the same target. Match or beat it for gold; 85% of it or more is silver, 70% or more bronze.",
   },
   {
     question: "I bought Pinochle before it was free. Do I have to pay again?",
     answer:
-      "No. The app recognizes the original purchase from your Apple Account and stays fully unlocked — no trial, nothing to buy, nothing to do. On a new device, sign in with the same Apple Account.",
+      "No. The app recognizes the original purchase from your Apple Account and stays fully unlocked, no trial, nothing to buy, nothing to do. On a new device, sign in with the same Apple Account.",
   },
   {
     question: "I want a refund, or I was charged incorrectly.",
