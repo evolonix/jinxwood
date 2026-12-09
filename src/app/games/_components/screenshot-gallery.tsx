@@ -1,10 +1,20 @@
 import { useState } from "react";
-import { DEVICES, SHOTS, type Device } from "../_lib/content";
+import type { Device, Shot } from "../_lib/types";
 import { DeviceFrame } from "./device-frame";
 
-export function ScreenshotGallery() {
-  const [device, setDevice] = useState<Device>("iPhone");
-  const shots = SHOTS.filter((s) => s.device === device);
+interface ScreenshotGalleryProps {
+  /** Every screenshot, each tagged with its device. */
+  shots: readonly Shot[];
+  /** The devices to choose from, in order; the first is shown to start. */
+  devices: readonly Device[];
+}
+
+export function ScreenshotGallery({
+  shots: all,
+  devices,
+}: ScreenshotGalleryProps) {
+  const [device, setDevice] = useState<Device>(devices[0]);
+  const shots = all.filter((s) => s.device === device);
 
   return (
     <div>
@@ -16,7 +26,7 @@ export function ScreenshotGallery() {
         aria-label="Choose a device"
         className="mb-8 flex flex-wrap gap-2"
       >
-        {DEVICES.map((d) => {
+        {devices.map((d) => {
           const active = d === device;
           return (
             <button

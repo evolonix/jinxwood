@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { PLAY, type StorePage } from "../_lib/content";
+import { useGameSite } from "../_lib/game-site";
 import { AppStoreBadge } from "./app-store-badge";
+import { ComingSoonBadge } from "./coming-soon-badge";
 import { GooglePlayBadge } from "./google-play-badge";
 
 interface StoreBadgesProps {
@@ -8,23 +9,29 @@ interface StoreBadgesProps {
   /** Where there's room for one badge only: the visitor's own store. */
   single?: boolean;
   /** The App Store custom product page to link (Google Play has the one listing). */
-  page?: StorePage;
+  page?: string;
 }
 
 /**
- * The store badges, wherever the site asks for the download. The App Store
- * always; Google Play once the Play listing is live (PLAY.live). `single` picks
- * the one that fits the device — Google Play on Android and Chromebooks (which
- * install from Google Play), the App Store everywhere else.
+ * The store badges, wherever the site asks for the download: one for each
+ * store whose listing is live (the game's GameSite says which). `single` picks
+ * the one that fits the device: Google Play on Android and Chromebooks (which
+ * install from Google Play), the App Store everywhere else. A game in neither
+ * store yet shows that it is coming instead, so there is never a dead link.
  */
 export function StoreBadges({ className, single, page }: StoreBadgesProps) {
+  const { appStore, googlePlay } = useGameSite();
   const [playDevice] = useState(
     () =>
       typeof navigator !== "undefined" &&
       /Android|CrOS/i.test(navigator.userAgent),
   );
 
-  if (!PLAY.live) return <AppStoreBadge className={className} page={page} />;
+  if (!appStore.live && !googlePlay.live)
+    return <ComingSoonBadge className={className} />;
+  if (!googlePlay.live)
+    return <AppStoreBadge className={className} page={page} />;
+  if (!appStore.live) return <GooglePlayBadge className={className} />;
   if (single)
     return playDevice ? (
       <GooglePlayBadge className={className} />

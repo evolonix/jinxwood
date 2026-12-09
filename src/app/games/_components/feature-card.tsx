@@ -1,5 +1,6 @@
-import { storeUrl, type Feature, type FeatureIcon } from "../_lib/content";
-import { AppLink } from "../../../_components/app-link";
+import { appStoreUrl, useGameSite } from "../_lib/game-site";
+import type { Feature, FeatureIcon } from "../_lib/types";
+import { AppLink } from "../../_components/app-link";
 import { Card } from "./card";
 import {
   AppleIcon,
@@ -32,6 +33,7 @@ const ICONS: Record<
 };
 
 export function FeatureCard({ feature }: { feature: Feature }) {
+  const site = useGameSite();
   const Icon = ICONS[feature.icon];
   return (
     <Card className="h-full">
@@ -42,10 +44,10 @@ export function FeatureCard({ feature }: { feature: Feature }) {
         {feature.title}
       </h3>
       <p className="mt-2 text-sm text-parchment-muted">{feature.body}</p>
-      {feature.storePage && (
+      {feature.storePage && site.appStore.live && (
         // This feature's own App Store page (a custom product page).
         <AppLink
-          href={storeUrl(feature.storePage)}
+          href={appStoreUrl(site, feature.storePage)}
           target="_blank"
           rel="noopener noreferrer"
           icon={<AppleIcon className="h-4 w-4" />}

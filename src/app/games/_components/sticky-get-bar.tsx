@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
-import { APP, HERO } from "../_lib/content";
-import { GAME_FOOTER_ID } from "./game-footer";
+import { gameFooterId, useGameSite } from "../_lib/game-site";
 import { StoreBadges } from "./store-badges";
 
 /**
@@ -10,12 +9,14 @@ import { StoreBadges } from "./store-badges";
  * steps aside once the footers arrive, so it never covers their links.
  */
 export function StickyGetBar({ watchId }: { watchId: string }) {
+  const site = useGameSite();
+  const footerId = gameFooterId(site);
   const [pastHero, setPastHero] = useState(false);
   const [atFooter, setAtFooter] = useState(false);
 
   useEffect(() => {
     const hero = document.getElementById(watchId);
-    const footer = document.getElementById(GAME_FOOTER_ID);
+    const footer = document.getElementById(footerId);
     if (!hero || typeof IntersectionObserver === "undefined") return;
     const observer = new IntersectionObserver((entries) => {
       for (const entry of entries) {
@@ -28,7 +29,7 @@ export function StickyGetBar({ watchId }: { watchId: string }) {
     observer.observe(hero);
     if (footer) observer.observe(footer);
     return () => observer.disconnect();
-  }, [watchId]);
+  }, [watchId, footerId]);
 
   const show = pastHero && !atFooter;
 
@@ -44,9 +45,9 @@ export function StickyGetBar({ watchId }: { watchId: string }) {
     >
       <div className="flex items-center justify-between gap-3 px-4 py-3">
         <div className="min-w-0">
-          <p className="truncate text-sm font-semibold">{APP.shortName}</p>
+          <p className="truncate text-sm font-semibold">{site.shortName}</p>
           <p className="text-parchment-muted truncate text-xs">
-            {HERO.trust[0]}
+            {site.getLine}
           </p>
         </div>
         <StoreBadges single className="flex-none origin-right scale-90" />

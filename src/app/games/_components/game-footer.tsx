@@ -1,32 +1,29 @@
-import { AppLink } from "../../../_components/app-link";
-import { APP } from "../_lib/content";
-import { route } from "../_lib/routes";
-
-/** The id the phone's download bar watches, to get out of the way of the footers. */
-export const GAME_FOOTER_ID = "pinochle-footer";
+import { AppLink } from "../../_components/app-link";
+import { gameFooterId, gameRoute, useGameSite } from "../_lib/game-site";
 
 /**
- * The game's own closing band, above the site footer on every Pinochle page:
- * what the game promises, and its rules, support and policy pages.
+ * The game's own closing band, above the site footer on every page of the
+ * game: what the game promises, and its rules, support and policy pages. Its
+ * id is what the phone's download bar watches, to get out of the way.
  */
 export function GameFooter() {
+  const site = useGameSite();
+  const route = (path?: string) => gameRoute(site, path);
   return (
     <aside
-      id={GAME_FOOTER_ID}
-      aria-label={`About ${APP.shortName}`}
+      id={gameFooterId(site)}
+      aria-label={`About ${site.shortName}`}
       className="border-night-line bg-night-deep border-t"
     >
       <div className="px-safe-lg mx-auto flex max-w-6xl flex-col gap-4 py-8 text-sm sm:flex-row sm:items-center sm:justify-between">
         <div className="text-parchment-muted flex flex-col gap-1">
           <p>
-            {APP.name}. No ads &middot; no tracking &middot; nothing collected.
+            {site.name}. No ads &middot; no tracking &middot; nothing collected.
           </p>
-          <p className="text-xs">
-            Pinochle is a trick-taking card game. No wagering, no stakes.
-          </p>
+          <p className="text-xs">{site.footerNote}</p>
         </div>
         <nav
-          aria-label={`${APP.shortName} pages`}
+          aria-label={`${site.shortName} pages`}
           className="flex flex-wrap items-center gap-x-6 gap-y-3"
         >
           <AppLink to={route("/how-to-play")}>How to Play</AppLink>

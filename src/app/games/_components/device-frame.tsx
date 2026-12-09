@@ -1,6 +1,6 @@
-import { Enlarge, LargeImage } from "../../../_components/enlarge";
-import { asset } from "../_lib/asset";
-import type { Shot } from "../_lib/content";
+import { Enlarge, LargeImage } from "../../_components/enlarge";
+import { gameAsset, useGameSite } from "../_lib/game-site";
+import type { Shot } from "../_lib/types";
 
 /** How many pixels the screenshots' longest side is. */
 const SHOT_SIZE = 1200;
@@ -26,7 +26,7 @@ export function DeviceFrame({
   className,
   loading = "lazy",
 }: DeviceFrameProps) {
-  const src = asset(`img/shots/${shot.file}.webp`);
+  const src = gameAsset(useGameSite(), `img/shots/${shot.file}.webp`);
   return (
     <figure
       className={["flex flex-col gap-3", className].filter(Boolean).join(" ")}

@@ -1,6 +1,8 @@
 import { Outlet } from "react-router";
-import { GameFooter } from "./_components/game-footer";
-import { SubNav } from "./_components/sub-nav";
+import { GameFooter } from "../_components/game-footer";
+import { SubNav } from "../_components/sub-nav";
+import { GameSiteContext } from "../_lib/game-site";
+import { SITE } from "./_lib/site";
 
 /**
  * Wraps every Pinochle page inside the site's own header and footer: the
@@ -8,10 +10,10 @@ import { SubNav } from "./_components/sub-nav";
  */
 export default function PinochleLayout() {
   return (
-    <>
+    <GameSiteContext value={SITE}>
       <SubNav />
       <Outlet />
       <GameFooter />
-    </>
+    </GameSiteContext>
   );
 }

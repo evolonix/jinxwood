@@ -1,11 +1,9 @@
 import type { ReactNode } from "react";
 import { Link, useLocation } from "react-router";
-import { asset } from "../_lib/asset";
-import { APP } from "../_lib/content";
-import { PINOCHLE_BASE, route } from "../_lib/routes";
+import { gameAsset, gameBase, gameRoute, useGameSite } from "../_lib/game-site";
 import { useActiveSection } from "../_lib/use-active-section";
 
-// The game's own navigation, under the site header on every Pinochle page.
+// The game's own navigation, under the site header on every page of a game.
 // Most items are sections of the game's home page. The full rules are a route
 // of their own, the page search traffic lands on, so "How to Play" links there
 // while its `hash` ties it to the home page's rules band: scrolling past that
@@ -25,12 +23,15 @@ const TRACKED = ITEMS.map((item) => item.hash).filter(
 );
 
 export function SubNav() {
+  const site = useGameSite();
+  const base = gameBase(site);
+  const route = (path?: string) => gameRoute(site, path);
   const { pathname } = useLocation();
   // GitHub Pages redirects a route's bare path to its trailing-slash form, so
   // normalize before comparing.
   const path = pathname.replace(/\/+$/, "");
-  const onHome = path === PINOCHLE_BASE;
-  // Other Pinochle pages have their own anchors (the rules page has an #faq
+  const onHome = path === base;
+  // The game's other pages have their own anchors (the rules page has an #faq
   // too), so only the home page's sections light these items.
   const active = useActiveSection(onHome ? TRACKED : []);
 
@@ -50,18 +51,19 @@ export function SubNav() {
       <div className="px-safe-lg mx-auto flex max-w-6xl flex-col gap-1 py-2 sm:h-(--subnav-h) sm:flex-row sm:items-center sm:gap-4 sm:py-0">
         <SectionLink
           hash="#top"
+          base={base}
           onHome={onHome}
           className="flex shrink-0 items-center gap-2"
         >
           <img
-            src={asset("img/app-icon.webp")}
+            src={gameAsset(site, "img/app-icon.webp")}
             alt=""
             width={28}
             height={28}
             className="h-7 w-7 rounded-[0.4rem] ring-1 ring-white/10"
           />
           <span className="font-display text-lg font-semibold">
-            {APP.shortName}
+            {site.shortName}
           </span>
         </SectionLink>
 
@@ -69,7 +71,7 @@ export function SubNav() {
             second row under the game's name. Nothing scrolls sideways: at
             320px wide (a 400% zoom) every item is still on screen. */}
         <nav
-          aria-label={APP.shortName}
+          aria-label={site.shortName}
           className="-mx-3 flex flex-wrap items-center gap-x-1 sm:mx-0 sm:-mr-2 sm:ml-auto sm:flex-nowrap"
         >
           {ITEMS.map((item) => {
@@ -102,6 +104,7 @@ export function SubNav() {
               <SectionLink
                 key={item.label}
                 hash={item.hash!}
+                base={base}
                 onHome={onHome}
                 ariaCurrent={current === "true" ? "true" : undefined}
                 className={className}
@@ -119,6 +122,8 @@ export function SubNav() {
 interface SectionLinkProps {
   /** An anchor on the game's home page, e.g. "#features". */
   hash: string;
+  /** The game's home page. */
+  base: string;
   onHome: boolean;
   className?: string;
   ariaCurrent?: "true";
@@ -133,6 +138,7 @@ interface SectionLinkProps {
  */
 function SectionLink({
   hash,
+  base,
   onHome,
   className,
   ariaCurrent,
@@ -147,7 +153,7 @@ function SectionLink({
   }
   return (
     <Link
-      to={{ pathname: PINOCHLE_BASE, hash }}
+      to={{ pathname: base, hash }}
       viewTransition
       className={className}
       aria-current={ariaCurrent}
