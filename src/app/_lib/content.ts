@@ -229,7 +229,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "war",
-    name: "War: The Card Game",
+    name: "War: Classic",
     line: "Flip a card, win the battle, take the deck.",
     icon: {
       src: "/media/war/img/app-icon.webp",
