@@ -344,7 +344,7 @@ export default function Home() {
           <h2 className="text-3xl sm:text-4xl">The game in six steps</h2>
           <p className="mt-4 max-w-2xl text-lg text-parchment-muted">
             Two-handed pinochle plays in two phases. Here&apos;s the shape of
-            it, start to 1,000 — the app teaches the rest as you go, and the{" "}
+            it, start to 1,000. The app teaches the rest as you go, and the{" "}
             <AppLink to={route("/how-to-play")}>
               complete two-handed pinochle rules
             </AppLink>{" "}
@@ -476,7 +476,7 @@ function BadgeGrid({ badges }: { badges: Badge[] }) {
         <li key={badge.file} className="flex flex-col items-center gap-2">
           <img
             src={asset(`img/gc/${badge.file}.webp`)}
-            alt={`${badge.name} — card artwork`}
+            alt={`${badge.name}: card artwork`}
             loading="lazy"
             decoding="async"
             className="aspect-square w-full rounded-2xl object-cover ring-1 ring-night-line"

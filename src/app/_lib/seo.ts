@@ -53,32 +53,32 @@ export function isNoindex(seo: PageSeo): boolean {
 
 const STATIC_PAGES: Record<string, PageSeo> = {
   "/": {
-    title: "Jinxwood — Games with a Little Mischief and a Little Magic",
+    title: "Jinxwood: Games with a Little Mischief and a Little Magic",
     description:
       "Jinxwood is a small game studio making warm, well-crafted games with a little mischief and a little magic. Home of Pinochle: Two-Handed.",
   },
   "/games": {
-    title: "Games — Jinxwood",
+    title: "Jinxwood: Games",
     description:
       "The games from Jinxwood, starting with Pinochle: Two-Handed, the classic two-player card duel for iPhone, iPad, Mac, Apple TV, and Android.",
   },
   "/press": {
-    title: "Press and Brand Kit — Jinxwood",
+    title: "Jinxwood: Press and Brand Kit",
     description:
       "Jinxwood's press kit: studio facts, logo downloads, the color palette and typography, and who to contact.",
   },
   "/wallpapers": {
-    title: "Wallpapers for Phone, Tablet and Desktop — Jinxwood",
+    title: "Jinxwood: Wallpapers for Phone, Tablet and Desktop",
     description:
       "Free Jinxwood wallpapers for your own screens: the cat in the hollow for phones, tablets and desktops, dark or light, plain or over the forest.",
   },
   "/privacy": {
-    title: "Privacy — Jinxwood",
+    title: "Jinxwood: Privacy",
     description:
       "This website sets no cookies, runs no analytics and loads nothing from third parties. Each Jinxwood game has its own privacy policy.",
   },
   "/terms": {
-    title: "Terms — Jinxwood",
+    title: "Jinxwood: Terms",
     description:
       "The terms for using the Jinxwood website, in plain words. Each Jinxwood game has its own terms of use.",
   },
@@ -102,7 +102,7 @@ export const PAGES: Record<string, PageSeo> = {
 
 /** Applied to any URL that didn't match a route, so 404s stay out of the index. */
 export const NOT_FOUND_SEO: PageSeo = {
-  title: "Page not found — Jinxwood",
+  title: "Jinxwood: Page not found",
   description: "That page doesn't exist. Head back to the Jinxwood home page.",
   noindex: true,
 };
