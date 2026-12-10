@@ -1,5 +1,7 @@
-// Optimizes the Pinochle app's marketing assets into public/media/pinochle/img/
-// for the web.
+// Optimizes a game's marketing assets into public/media/<slug>/img/ for the web.
+// Pinochle by default; the other kit games set GAME_SLUG and GAME_DIR:
+//
+//   GAME_SLUG=gin-rummy GAME_DIR=/path/to/gin-rummy npm run build:pinochle
 //
 //   store-raw/*.png            ->  shots/*.webp    (device screenshots)
 //   gc-assets/*.png            ->  gc/*.webp       (Game Center card art)
@@ -19,7 +21,11 @@ import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SRC = process.env.PINOCHLE_DIR || join(repoRoot, "..", "pinochle-app");
+const SLUG = process.env.GAME_SLUG || "pinochle";
+const SRC =
+  process.env.GAME_DIR ||
+  process.env.PINOCHLE_DIR ||
+  join(repoRoot, "..", "pinochle-app");
 
 // Raw device captures, not Docs/store-shots — those are App Store panels with
 // marketing headlines baked in, and this site frames the shots itself.
@@ -27,7 +33,7 @@ const shotsSrc = join(SRC, "Builds", "store-raw");
 const gcSrc = join(SRC, "Docs", "gc-assets");
 const iconSrc = join(SRC, "Assets", "Icons", "icon-1024.png");
 
-const img = join(repoRoot, "public", "media", "pinochle", "img");
+const img = join(repoRoot, "public", "media", SLUG, "img");
 const shotsOut = join(img, "shots");
 const gcOut = join(img, "gc");
 
@@ -126,4 +132,4 @@ if (existsSync(iconSrc)) {
   console.log(`  icon:   -> app-icon.webp`);
 }
 
-console.log(`\nOptimized ${count} assets into public/media/pinochle/img/.`);
+console.log(`\nOptimized ${count} assets into public/media/${SLUG}/img/.`);

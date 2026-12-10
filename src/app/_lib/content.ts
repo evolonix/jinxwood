@@ -173,12 +173,16 @@ export interface UpcomingGame {
   /** One line about the game, as the games' own "More from Jinxwood Games" says it. */
   line: string;
   icon: GameImage;
+  /** Its own pages on this site, once it has them: the entry links there. */
+  page?: string;
 }
 
 /**
  * The games shown as coming soon: the two being built first, then the six
- * planned ones in no settled order. Each has no page, price or store link of
- * its own until it is released and moves to GAMES. Icons: npm run
+ * planned ones in no settled order. None has a price or store link until it is
+ * released and moves to GAMES; the two being built have their own pages
+ * already (`page`), which the stores link to while their listings are
+ * prepared. Icons: npm run
  * build:coming-soon copies them from the game repos (for a planned game, the
  * first bake of its icon idea).
  */
@@ -193,6 +197,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
       height: 512,
       alt: "",
     },
+    page: "/games/gin-rummy",
   },
   {
     slug: "crazy-eights",
@@ -204,6 +209,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
       height: 512,
       alt: "",
     },
+    page: "/games/crazy-eights",
   },
   {
     slug: "cribbage",

@@ -1,10 +1,10 @@
 import { AppLink } from "../../_components/app-link";
-import { StoreBadges } from "./_components/store-badges";
+import { StoreBadges } from "../_components/store-badges";
 import { Button } from "../../_components/button";
-import { Card } from "./_components/card";
-import { DeviceFrame } from "./_components/device-frame";
+import { Card } from "../_components/card";
+import { DeviceFrame } from "../_components/device-frame";
 import { Eyebrow } from "../../_components/eyebrow";
-import { FeatureCard } from "./_components/feature-card";
+import { FeatureCard } from "../_components/feature-card";
 import {
   AndroidIcon,
   AndroidTVIcon,
@@ -13,14 +13,15 @@ import {
   IPadIcon,
   IPhoneIcon,
   MacIcon,
-} from "./_components/icons";
-import { ScreenshotGallery } from "./_components/screenshot-gallery";
-import { StickyGetBar } from "./_components/sticky-get-bar";
+} from "../_components/icons";
+import { ScreenshotGallery } from "../_components/screenshot-gallery";
+import { StickyGetBar } from "../_components/sticky-get-bar";
 import { VideoFrame } from "../../_components/video-frame";
 import { asset } from "./_lib/asset";
 import {
   ACHIEVEMENTS,
   APP,
+  DEVICES,
   DOWNLOAD_FAQS,
   REVIEWS,
   FEATURES,
@@ -257,7 +258,7 @@ export default function Home() {
             Pick a device to take a look.
           </p>
           <div className="mt-10">
-            <ScreenshotGallery />
+            <ScreenshotGallery shots={SHOTS} devices={DEVICES} />
           </div>
         </div>
       </section>
