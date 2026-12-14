@@ -41,13 +41,20 @@
   /* Each newer game's own colors, the same three its store screenshots use
      (the game's StoreShotComposer): its table's felt, fading through a deeper
      tone into its dark ground. The hero on the game's pages is that gradient.
-     Gin Rummy is teal; Crazy Eights is Mulberry, the table it opens on. */
+     Gin Rummy is teal; Crazy Eights is Mulberry, the table it opens on; Golf
+     is Fairway and Cribbage Navy, the tables they open on. */
   --color-gin-600: rgb(2 124 124);
   --color-gin-800: rgb(3 70 73);
   --color-gin-950: rgb(8 24 31);
   --color-eights-600: rgb(98 42 96);
   --color-eights-800: rgb(52 22 52);
   --color-eights-950: rgb(22 10 24);
+  --color-golf-600: rgb(40 62 22);
+  --color-golf-800: rgb(22 34 12);
+  --color-golf-950: rgb(9 14 5);
+  --color-cribbage-600: rgb(20 32 62);
+  --color-cribbage-800: rgb(11 18 34);
+  --color-cribbage-950: rgb(5 8 15);
 
   --shadow-glow:
     0 0 0 1px rgb(242 169 59 / 0.25), 0 8px 30px -6px rgb(242 169 59 / 0.45);
