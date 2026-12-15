@@ -53,11 +53,12 @@ export function KitPrivacy({ facts }: { facts: KitPrivacyFacts }) {
 
       <Clause heading="Data collection">
         <p>
-          The app does not collect, store, or transmit any personal data. There
-          are no accounts, no analytics, no advertising, and no tracking of any
-          kind. Your match progress and settings are stored only on your device.
-          Scores and achievements you earn through Game Center are kept by
-          Apple, and through Google Play Games by Google.
+          The app does not collect or store any personal data, and sends none to
+          the developer. There are no accounts, no analytics, no advertising,
+          and no tracking of any kind. Your match progress and settings are
+          stored only on your device. Scores and achievements you earn through
+          Game Center are kept by Apple, and through Google Play Games by
+          Google.
         </p>
       </Clause>
 
