@@ -50,6 +50,12 @@ export interface GameVideo {
 export interface Game {
   /** URL segment: /games/<slug>. */
   slug: string;
+  /**
+   * The game's key in the card kit's StudioCatalog (its GameIdentity.CatalogKey),
+   * which the games use to find it in /catalog/v1.json. Not the slug: the kit's
+   * keys have no hyphens. Checked at build time (src/app/_lib/catalog.ts).
+   */
+  catalogKey: string;
   name: string;
   shortName: string;
   subtitle: string;
@@ -81,6 +87,7 @@ export interface Game {
 export const GAMES: readonly Game[] = [
   {
     slug: "pinochle",
+    catalogKey: "pinochle",
     name: "Pinochle: Two-Handed",
     shortName: "Pinochle",
     subtitle: "The classic two-handed duel",
@@ -169,6 +176,8 @@ export const GAMES: readonly Game[] = [
 /** A game on its way: named and shown with its icon, with nothing to buy yet. */
 export interface UpcomingGame {
   slug: string;
+  /** The game's key in the card kit's StudioCatalog, as on Game. */
+  catalogKey: string;
   name: string;
   /** One line about the game, as the games' own "More from Jinxwood Games" says it. */
   line: string;
@@ -189,6 +198,7 @@ export interface UpcomingGame {
 export const COMING_SOON: readonly UpcomingGame[] = [
   {
     slug: "gin-rummy",
+    catalogKey: "ginrummy",
     name: "Gin Rummy: Classic",
     line: "Melds, knocks and the perfect gin.",
     icon: {
@@ -201,6 +211,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "crazy-eights",
+    catalogKey: "crazyeights",
     name: "Crazy Eights: Classic",
     line: "Match the pile, play an eight, call the suit.",
     icon: {
@@ -213,6 +224,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "cribbage",
+    catalogKey: "cribbage",
     name: "Cribbage: Two-Handed",
     line: "Fifteens, pegs and the race to 121.",
     icon: {
@@ -225,6 +237,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "golf",
+    catalogKey: "golf",
     name: "Golf: Six-Card",
     line: "Swap, flip and keep your score low.",
     icon: {
@@ -237,6 +250,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "war",
+    catalogKey: "war",
     name: "War: Classic",
     line: "Flip a card, win the battle, take the deck.",
     icon: {
@@ -248,6 +262,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "rummy-500",
+    catalogKey: "rummy500",
     name: "Rummy 500: Classic",
     line: "Meld, lay off and race to 500.",
     icon: {
@@ -259,6 +274,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "canasta",
+    catalogKey: "canasta",
     name: "Canasta: Two-Handed",
     line: "Build canastas, freeze the pile, go out first.",
     icon: {
@@ -270,6 +286,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
   },
   {
     slug: "go-fish",
+    catalogKey: "gofish",
     name: "Go Fish: Classic",
     line: "Ask for a rank, make books, go fish.",
     icon: {
