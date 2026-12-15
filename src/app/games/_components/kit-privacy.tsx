@@ -22,7 +22,8 @@ export interface KitPrivacyFacts {
  * The privacy policy of record for a game built on the card kit: the URL given
  * to both stores, so the prose here is the published policy. Every kit game
  * keeps the same promise (nothing collected; Game Center, Google Play Games,
- * SharePlay and the reminder all stay with Apple, Google or the device), so
+ * SharePlay and the reminder all stay with Apple, Google or the device; the
+ * one request of the kit's own reads the public /catalog/v1.json), so
  * the words are shared and only the game's name changes. Keep edits
  * deliberate and bump the game's PRIVACY.updated whenever the text changes.
  */
@@ -107,11 +108,27 @@ export function KitPrivacy({ facts }: { facts: KitPrivacyFacts }) {
         </p>
       </Clause>
 
+      <Clause heading="Our other games">
+        <p>
+          To show which of our other games you can download, the app may check a
+          short public list of Jinxwood games at jinxwood.com when it opens, at
+          most once every six hours. The request sends nothing about you or how
+          you play, and the app works the same without it. Like any website,
+          jinxwood.com is served by its host, GitHub Pages, which receives your
+          device&apos;s IP address with the request and handles it under{" "}
+          <AppLink href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+            GitHub&apos;s privacy statement
+          </AppLink>
+          . We do not receive or have access to that information.
+        </p>
+      </Clause>
+
       <Clause heading="Deleting your data" id="delete-your-data">
         <p>
-          {site.name} has no servers, so the developer holds no data about you
-          to delete. What the app saves lives in these places, and you can
-          remove each one yourself:
+          {site.name} has no accounts and sends nothing about you to the
+          developer, so the developer holds no data about you to delete. What
+          the app saves lives in these places, and you can remove each one
+          yourself:
         </p>
         <ul className="list-disc space-y-2 pl-6">
           <li>

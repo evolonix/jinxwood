@@ -91,11 +91,27 @@ export default function Privacy() {
         </p>
       </Clause>
 
+      <Clause heading="Our other games">
+        <p>
+          To show which of our other games you can download, the app may check a
+          short public list of Jinxwood games at jinxwood.com when it opens, at
+          most once every six hours. The request sends nothing about you or how
+          you play, and the app works the same without it. Like any website,
+          jinxwood.com is served by its host, GitHub Pages, which receives your
+          device&apos;s IP address with the request and handles it under{" "}
+          <AppLink href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+            GitHub&apos;s privacy statement
+          </AppLink>
+          . We do not receive or have access to that information.
+        </p>
+      </Clause>
+
       <Clause heading="Deleting your data" id="delete-your-data">
         <p>
-          Pinochle: Two-Handed has no servers, so the developer holds no data
-          about you to delete. What the app saves lives in these places, and you
-          can remove each one yourself:
+          Pinochle: Two-Handed has no accounts and sends nothing about you to
+          the developer, so the developer holds no data about you to delete.
+          What the app saves lives in these places, and you can remove each one
+          yourself:
         </p>
         <ul className="list-disc space-y-2 pl-6">
           <li>
