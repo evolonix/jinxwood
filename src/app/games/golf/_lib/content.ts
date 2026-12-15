@@ -527,7 +527,7 @@ export const SUPPORT_FAQS: Faq[] = [
 // The prose is shared by every card-kit game (_components/kit-privacy.tsx and
 // kit-terms.tsx); these are the facts it states for this one.
 export const PRIVACY: KitPrivacyFacts = {
-  updated: "December 14, 2026",
+  updated: "December 15, 2026",
   applePolicyUrl: "https://www.apple.com/legal/privacy/",
   googlePolicyUrl: "https://policies.google.com/privacy",
   contactEmail: "privacy@jinxwood.games",
