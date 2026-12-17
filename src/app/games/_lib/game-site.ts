@@ -16,6 +16,12 @@ export interface GameSite {
   footerNote: string;
   /** What the phone's download bar says under the game's name. */
   getLine: string;
+  /**
+   * False while the game has no screenshots yet (they come with its store
+   * art): the navigation leaves out its Screenshots link. Leave it out once
+   * the shots are in.
+   */
+  screenshots?: boolean;
   appStore: {
     /** False until the listing is public: no App Store badge or link shows. */
     live: boolean;

@@ -148,13 +148,27 @@ export function KitHome({ game }: { game: KitGame }) {
             />
           </div>
 
-          <div className="lg:pl-6">
-            <DeviceFrame
-              shot={screenshots.hero}
-              showLabel={false}
-              loading="eager"
-            />
-          </div>
+          {screenshots ? (
+            <div className="lg:pl-6">
+              <DeviceFrame
+                shot={screenshots.hero}
+                showLabel={false}
+                loading="eager"
+              />
+            </div>
+          ) : (
+            // Until the game has screenshots, its icon fills the hero's other
+            // half on a wide screen. A phone has the small one above.
+            <div className="hidden justify-center lg:flex">
+              <img
+                src={gameAsset(site, "img/app-icon.webp")}
+                alt=""
+                width={512}
+                height={512}
+                className="w-80 rounded-[22%] shadow-2xl ring-1 ring-white/10"
+              />
+            </div>
+          )}
         </div>
       </section>
 
@@ -174,25 +188,27 @@ export function KitHome({ game }: { game: KitGame }) {
         </div>
       </section>
 
-      {/* Screenshots */}
-      <section
-        id="screenshots"
-        className="border-night-line bg-night-deep border-t"
-      >
-        <div className="px-safe-lg mx-auto max-w-6xl py-16 sm:py-20">
-          <Eyebrow className="mb-3">Screenshots</Eyebrow>
-          <h2 className="text-3xl sm:text-4xl">{screenshots.heading}</h2>
-          <p className="text-parchment-muted mt-4 max-w-2xl text-lg">
-            {screenshots.intro} Pick a device to take a look.
-          </p>
-          <div className="mt-10">
-            <ScreenshotGallery
-              shots={screenshots.shots}
-              devices={screenshots.devices}
-            />
+      {/* Screenshots, once the game has them */}
+      {screenshots && (
+        <section
+          id="screenshots"
+          className="border-night-line bg-night-deep border-t"
+        >
+          <div className="px-safe-lg mx-auto max-w-6xl py-16 sm:py-20">
+            <Eyebrow className="mb-3">Screenshots</Eyebrow>
+            <h2 className="text-3xl sm:text-4xl">{screenshots.heading}</h2>
+            <p className="text-parchment-muted mt-4 max-w-2xl text-lg">
+              {screenshots.intro} Pick a device to take a look.
+            </p>
+            <div className="mt-10">
+              <ScreenshotGallery
+                shots={screenshots.shots}
+                devices={screenshots.devices}
+              />
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Before you download: the questions that stop a visitor short of the
           badge, answered where they'd ask them. */}
@@ -292,7 +308,7 @@ export function KitHome({ game }: { game: KitGame }) {
                   ))}
                 </dl>
               </Card>
-              <DeviceFrame shot={screenshots.rules} />
+              {screenshots && <DeviceFrame shot={screenshots.rules} />}
             </div>
           </div>
 

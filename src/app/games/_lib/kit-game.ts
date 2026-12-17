@@ -46,7 +46,11 @@ export interface KitGame {
     intro: string;
     items: readonly Feature[];
   };
-  screenshots: {
+  /**
+   * Left out while the game has no screenshots yet: the home page then goes
+   * without the hero's picture, the gallery and the shot beside the rules.
+   */
+  screenshots?: {
     heading: string;
     intro: string;
     shots: readonly Shot[];

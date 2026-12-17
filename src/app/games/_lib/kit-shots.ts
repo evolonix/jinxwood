@@ -116,6 +116,11 @@ export function kitShots(
   return { shots, devices: DEVICES.map((d) => d.device) };
 }
 
+/** The devices a card-kit game is made for, as the support form lists them. */
+export function kitDevices(): Device[] {
+  return DEVICES.map((d) => d.device);
+}
+
 /** The hero's screenshot: the sideways iPhone capture of a scene. */
 export function kitHeroShot(scene: Scene): Shot {
   return {
