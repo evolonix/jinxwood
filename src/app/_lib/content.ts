@@ -159,16 +159,6 @@ export const GAMES: readonly Game[] = [
         url: "https://www.youtube.com/watch?v=KZ47CUTGEIk",
         length: "3:21",
       },
-      {
-        title: "The Daily Deal",
-        url: "https://www.youtube.com/watch?v=iOSe9AA31cA",
-        length: "0:33",
-      },
-      {
-        title: "On Apple TV and iPhone Duo",
-        url: "https://www.youtube.com/watch?v=r6DlMwoNE5k",
-        length: "0:34",
-      },
     ],
   },
 ];
