@@ -104,8 +104,8 @@ export const GAMES: readonly Game[] = [
     price: "Free to try for 14 days",
     priceNote: "One purchase after that. No subscription, no ads.",
     release: {
-      version: "2.0",
-      date: "November 20, 2026",
+      version: "2.1",
+      date: "December 17, 2026",
       firstReleased: "July 31, 2026",
     },
     developer: "Jinxwood Games",
@@ -151,7 +151,7 @@ export const GAMES: readonly Game[] = [
       },
       {
         title: "Now on Google Play",
-        url: "https://www.youtube.com/watch?v=fNI2BRRTUZ4",
+        url: "https://www.youtube.com/watch?v=uKRuMajtadk",
         length: "0:33",
       },
       {
