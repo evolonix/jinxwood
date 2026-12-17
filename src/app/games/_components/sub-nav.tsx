@@ -17,13 +17,17 @@ const ITEMS: { hash?: string; to?: string; label: string }[] = [
   { to: "/support", label: "Support" },
 ];
 
-// Sections tracked for the in-view highlight, in document order.
-const TRACKED = ITEMS.map((item) => item.hash).filter(
-  (hash): hash is string => hash !== undefined,
-);
-
 export function SubNav() {
   const site = useGameSite();
+  // A game with no screenshots yet has no gallery to link to.
+  const items =
+    site.screenshots === false
+      ? ITEMS.filter((item) => item.hash !== "#screenshots")
+      : ITEMS;
+  // Sections tracked for the in-view highlight, in document order.
+  const tracked = items
+    .map((item) => item.hash)
+    .filter((hash): hash is string => hash !== undefined);
   const base = gameBase(site);
   const route = (path?: string) => gameRoute(site, path);
   const { pathname } = useLocation();
@@ -33,7 +37,7 @@ export function SubNav() {
   const onHome = path === base;
   // The game's other pages have their own anchors (the rules page has an #faq
   // too), so only the home page's sections light these items.
-  const active = useActiveSection(onHome ? TRACKED : []);
+  const active = useActiveSection(onHome ? tracked : []);
 
   return (
     // Sticks under the site header from tablet width up. On a phone the two
@@ -74,7 +78,7 @@ export function SubNav() {
           aria-label={site.shortName}
           className="-mx-3 flex flex-wrap items-center gap-x-1 sm:mx-0 sm:-mr-2 sm:ml-auto sm:flex-nowrap"
         >
-          {ITEMS.map((item) => {
+          {items.map((item) => {
             // "page" when the item's own route is the one being viewed, "true"
             // when its section is in view: a section of this page is not the
             // same claim as being on that page, and assistive tech is told

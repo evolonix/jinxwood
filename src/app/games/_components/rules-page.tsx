@@ -35,8 +35,11 @@ interface RulesPageProps {
   faqs: readonly Faq[];
   /** What the app does for a player at the table, in the sidebar. */
   sidebarNote: string;
-  /** The screenshot after the rules, and what the app does for a learner. */
-  shot: Shot;
+  /**
+   * The screenshot after the rules; left out while the game has none. The
+   * referee line says what the app does for a learner.
+   */
+  shot?: Shot;
   referee: string;
   /** Which rules these are: the small print at the end. */
   note: string;
@@ -213,8 +216,10 @@ export function RulesPage({
             ))}
 
             <div className="border-night-line mt-14 border-t pt-8">
-              <DeviceFrame shot={shot} />
-              <p className="text-parchment-muted mt-4 text-sm">
+              {shot && <DeviceFrame shot={shot} />}
+              <p
+                className={`text-parchment-muted text-sm ${shot ? "mt-4" : ""}`}
+              >
                 {referee}{" "}
                 <AppLink to={{ pathname: route(), hash: "#features" }}>
                   See what else it does

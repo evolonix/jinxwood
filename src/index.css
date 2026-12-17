@@ -42,7 +42,8 @@
      (the game's StoreShotComposer): its table's felt, fading through a deeper
      tone into its dark ground. The hero on the game's pages is that gradient.
      Gin Rummy is teal; Crazy Eights is Mulberry, the table it opens on; Golf
-     is Fairway and Cribbage Navy, the tables they open on. */
+     is Fairway, Cribbage Navy, War Burgundy and Go Fish Pond, the tables they
+     open on. War's and Go Fish's store shots take these from here. */
   --color-gin-600: rgb(2 124 124);
   --color-gin-800: rgb(3 70 73);
   --color-gin-950: rgb(8 24 31);
@@ -55,6 +56,12 @@
   --color-cribbage-600: rgb(20 32 62);
   --color-cribbage-800: rgb(11 18 34);
   --color-cribbage-950: rgb(5 8 15);
+  --color-war-600: rgb(66 26 34);
+  --color-war-800: rgb(36 14 19);
+  --color-war-950: rgb(15 6 8);
+  --color-gofish-600: rgb(14 40 92);
+  --color-gofish-800: rgb(8 22 51);
+  --color-gofish-950: rgb(3 9 21);
 
   --shadow-glow:
     0 0 0 1px rgb(242 169 59 / 0.25), 0 8px 30px -6px rgb(242 169 59 / 0.45);

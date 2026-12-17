@@ -33,10 +33,10 @@ const GAMES = [
   { slug: "crazy-eights", repo: "crazy-eights", icon: APP_ICON },
   { slug: "cribbage", repo: "cribbage", icon: APP_ICON },
   { slug: "golf", repo: "golf", icon: APP_ICON },
-  { slug: "war", repo: "war", icon: ICON_IDEA },
+  { slug: "war", repo: "war", icon: APP_ICON },
   { slug: "rummy-500", repo: "rummy-500", icon: ICON_IDEA },
   { slug: "canasta", repo: "canasta", icon: ICON_IDEA },
-  { slug: "go-fish", repo: "go-fish", icon: ICON_IDEA },
+  { slug: "go-fish", repo: "go-fish", icon: APP_ICON },
 ];
 
 let missing = 0;

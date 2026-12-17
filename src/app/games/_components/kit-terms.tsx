@@ -18,6 +18,12 @@ export interface KitTermsFacts {
   kind: string;
   supportEmail: string;
   privacyEmail: string;
+  /**
+   * What else stays free whatever the trial says, as a sentence, for a game
+   * that gives more away than the Daily Deal and the guided first game. War:
+   * classic War. Left out, the clause says nothing more.
+   */
+  alsoFree?: string;
 }
 
 /**
@@ -67,7 +73,7 @@ export function KitTerms({ facts }: { facts: KitTermsFacts }) {
           the free trial. After that, a one-time in-app purchase unlocks it for
           good. There is no subscription. A match you had already started can
           always be finished, and the Daily Deal and the guided first game stay
-          free either way.
+          free either way.{facts.alsoFree && <> {facts.alsoFree}</>}
         </p>
         <p>
           Purchases are made and processed by Apple or Google; the developer
