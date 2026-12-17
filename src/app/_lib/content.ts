@@ -157,7 +157,7 @@ export const GAMES: readonly Game[] = [
       {
         title: "How to play: the rules in three minutes",
         url: "https://www.youtube.com/watch?v=KZ47CUTGEIk",
-        length: "3:21",
+        length: "3:12",
       },
     ],
   },

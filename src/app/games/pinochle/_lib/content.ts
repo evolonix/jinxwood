@@ -50,8 +50,8 @@ export const RULES_VIDEO = {
   captions: "video/pinochle-how-to-play.en.vtt",
   youtube: "https://www.youtube.com/watch?v=KZ47CUTGEIk",
   /** ISO 8601 length and publication date, for search engines. */
-  duration: "PT3M21S",
-  published: "2026-11-22",
+  duration: "PT3M12S",
+  published: "2026-12-17",
 } as const;
 
 /* -- Google Play listing (2.0) --------------------------------------------- */
