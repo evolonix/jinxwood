@@ -14,12 +14,14 @@
 // is also why the imports below spell out their .ts extensions, and why the
 // files it reaches have to stay free of anything a bundler would resolve.
 
+import { CANASTA_PAGES } from "../games/canasta/_lib/seo.ts";
 import { CRAZY_EIGHTS_PAGES } from "../games/crazy-eights/_lib/seo.ts";
 import { CRIBBAGE_PAGES } from "../games/cribbage/_lib/seo.ts";
 import { GIN_RUMMY_PAGES } from "../games/gin-rummy/_lib/seo.ts";
 import { GO_FISH_PAGES } from "../games/go-fish/_lib/seo.ts";
 import { GOLF_PAGES } from "../games/golf/_lib/seo.ts";
 import { PINOCHLE_PAGES } from "../games/pinochle/_lib/seo.ts";
+import { RUMMY_500_PAGES } from "../games/rummy-500/_lib/seo.ts";
 import { WAR_PAGES } from "../games/war/_lib/seo.ts";
 
 /** Canonical origin, no trailing slash. */
@@ -110,6 +112,8 @@ export const PAGES: Record<string, PageSeo> = {
   ...GOLF_PAGES,
   ...WAR_PAGES,
   ...GO_FISH_PAGES,
+  ...RUMMY_500_PAGES,
+  ...CANASTA_PAGES,
 };
 
 /** Applied to any URL that didn't match a route, so 404s stay out of the index. */

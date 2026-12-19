@@ -34,8 +34,8 @@ const GAMES = [
   { slug: "cribbage", repo: "cribbage", icon: APP_ICON },
   { slug: "golf", repo: "golf", icon: APP_ICON },
   { slug: "war", repo: "war", icon: APP_ICON },
-  { slug: "rummy-500", repo: "rummy-500", icon: ICON_IDEA },
-  { slug: "canasta", repo: "canasta", icon: ICON_IDEA },
+  { slug: "rummy-500", repo: "rummy-500", icon: APP_ICON },
+  { slug: "canasta", repo: "canasta", icon: APP_ICON },
   { slug: "go-fish", repo: "go-fish", icon: APP_ICON },
 ];
 
