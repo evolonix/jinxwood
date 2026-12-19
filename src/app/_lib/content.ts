@@ -188,10 +188,9 @@ export interface UpcomingGame {
 
 /**
  * The games shown as coming soon: the six being built first, then the two
- * planned ones in no settled order. None has a price or store link until it is
- * released and moves to GAMES; the six being built have their own pages
- * already (`page`), which the stores link to while their listings are
- * prepared. Icons: npm run
+ * that followed them. None has a price or store link until it is released and
+ * moves to GAMES; all eight have their own pages already (`page`), which the
+ * stores link to while their listings are prepared. Icons: npm run
  * build:coming-soon copies them from the game repos (for a planned game, the
  * first bake of its icon idea).
  */
@@ -272,6 +271,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
       height: 512,
       alt: "",
     },
+    page: "/games/rummy-500",
   },
   {
     slug: "canasta",
@@ -284,6 +284,7 @@ export const COMING_SOON: readonly UpcomingGame[] = [
       height: 512,
       alt: "",
     },
+    page: "/games/canasta",
   },
   {
     slug: "go-fish",
