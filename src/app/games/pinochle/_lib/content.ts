@@ -15,7 +15,7 @@ export const STORE = {
   appId: "6759009060",
   slug: "pinochle-two-handed",
   /** Marketing version live on the store. */
-  version: "2.0",
+  version: "2.1",
 } as const;
 
 /** Canonical App Store listing URL. Every store link on the site uses this. */
@@ -48,10 +48,10 @@ export const RULES_VIDEO = {
   file: "video/pinochle-how-to-play.mp4",
   poster: "video/pinochle-how-to-play-poster.webp",
   captions: "video/pinochle-how-to-play.en.vtt",
-  youtube: "https://www.youtube.com/watch?v=KZ47CUTGEIk",
+  youtube: "https://www.youtube.com/watch?v=apjHWXsNtl8",
   /** ISO 8601 length and publication date, for search engines. */
-  duration: "PT3M21S",
-  published: "2026-11-22",
+  duration: "PT3M12S",
+  published: "2026-12-23",
 } as const;
 
 /* -- Google Play listing (2.0) --------------------------------------------- */
@@ -121,26 +121,37 @@ export const DESCRIPTION: string[] = [
 /* -- What's new ----------------------------------------------------------- */
 // The listing's "What's New" notes, lightly condensed: this version first,
 // then the release before it when there is one worth repeating (EARLIER_RELEASE).
-// 2.0 follows 1.1 directly, so its highlights cover everything new since 1.1.
 export const WHATS_NEW: string[] = [
-  ...(PLAY.live
-    ? [
-        "Now on Google Play: Android phones, tablets, and foldables, Chromebooks, and Android TV.",
-      ]
-    : []),
-  "Play upright on iPhone: the table stacks top to bottom and your hand sits in one arc under your thumb. Turn the phone any time and the table follows.",
-  "Made for iPhone Duo: folded or open, upright or sideways, switching as you fold and unfold.",
-  "A whole new look, with cameo court cards: kings, queens, and jacks in gold-framed profile.",
-  "The Daily Deal, free for good: build a streak, with streak freezes, and match or beat Ace's score on the same cards for gold.",
-  "Meet your opponents: Dix, Jack, and Ace are the Easy, Medium, and Hard computers.",
-  "A guided first game, and a coach after every deal.",
-  "Your stats, and a ladder: beat each computer three times to earn a new card-back color, the Walnut table, and the Crown card back.",
+  "Pinochle now comes from Jinxwood Games.",
+  "Meet Ivy, Hazel, and Jinx, your Easy, Medium, and Hard opponents.",
+  "New looks for everyone: the Twilight table, the Nightshade card-back color, and the Jinxwood back. Plum, Walnut, and the Crown back, which you used to earn, are now free.",
+  "New rewards to win: beat Ivy, Hazel, and Jinx three times each for Cornflower, the Black Forest table, and the Binokel back, and earn Pewter with your first Daily Deal gold.",
+  "Play Again right from the scorecard when a game ends.",
+  "Leave an online match from the pause menu (Apple devices).",
+  "Turn the coach's tips on or off in Settings.",
+  "Roomier menus on large screens, and the table stays inside every TV's edges.",
+  "Your settings, stats, streak, and purchase carry over just as they were.",
 ];
 
 /** The release before this one, listed under the new one, or null when the
- * listing has nothing earlier worth repeating. */
-export const EARLIER_RELEASE: { version: string; items: string[] } | null =
-  null;
+ * listing has nothing earlier worth repeating. 2.0 came out three weeks before
+ * 2.1, so its highlights stay; its opponent names and rewards are left out,
+ * since 2.1 replaced them. */
+export const EARLIER_RELEASE: { version: string; items: string[] } | null = {
+  version: "2.0",
+  items: [
+    ...(PLAY.live
+      ? [
+          "Pinochle came to Google Play: Android phones, tablets, and foldables, Chromebooks, and Android TV.",
+        ]
+      : []),
+    "Play upright on iPhone: the table stacks top to bottom and your hand sits in one arc under your thumb. Turn the phone any time and the table follows.",
+    "Made for iPhone Duo: folded or open, upright or sideways, switching as you fold and unfold.",
+    "A whole new look, with cameo court cards: kings, queens, and jacks in gold-framed profile.",
+    "The Daily Deal, free for good: build a streak, with streak freezes, and beat the Hard computer's score on the same cards for gold.",
+    "A guided first game, and a coach after every deal.",
+  ],
+};
 
 /* -- Before you download -------------------------------------------------- */
 // The home page's FAQ: the questions that stop someone short of the download
@@ -160,7 +171,7 @@ export const DOWNLOAD_FAQS: Faq[] = [
   {
     question: "I've never played. Can I learn here?",
     answer:
-      "Yes. A guided first game teaches you a real deal, one short tip at a time. After that, Dix, the Easy opponent, points out a good card when you're stuck, and a coach names your costliest slip after every deal. How to Play shows every meld in real cards.",
+      "Yes. A guided first game teaches you a real deal, one short tip at a time. After that, Ivy, the Easy opponent, points out a good card when you're stuck, and a coach names your costliest slip after every deal. How to Play shows every meld in real cards.",
   },
   {
     question: "Can I play with family and friends?",
@@ -272,19 +283,19 @@ export const FEATURES: Feature[] = [
   },
   {
     title: "A guided first game",
-    body: "New to pinochle? Play a real deal with a short tip at each step. After that, the game always shows which cards you can play, and Dix, the Easy opponent, suggests one when you stall.",
+    body: "New to pinochle? Play a real deal with a short tip at each step. After that, the game always shows which cards you can play, and Ivy, the Easy opponent, suggests one when you stall.",
     icon: "book",
     storePage: "learn",
   },
   {
     title: "The Daily Deal",
-    body: "The same cards for everyone, every day, and free for good. Match or beat the score Ace, the Hard opponent, makes on those cards to win gold. Build a streak, with streak freezes for the days life gets in the way.",
+    body: "The same cards for everyone, every day, and free for good. Match or beat the score Jinx, the Hard opponent, makes on those cards to win gold. Build a streak, with streak freezes for the days life gets in the way.",
     icon: "calendar",
     storePage: "daily",
   },
   {
     title: "Three opponents, and a ladder",
-    body: "Dix, Jack, and Ace run from an easygoing teacher to a shark that counts every card played. Beat each one three times to earn a new card back or table. After every deal, a coach shows you where the points went.",
+    body: "Ivy, Hazel, and Jinx run from an easygoing teacher to a shark that counts every card played. Beat each one three times to earn a new card-back color, table, or card back. After every deal, a coach shows you where the points went.",
     icon: "cpu",
   },
   {
@@ -296,7 +307,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: "Make it yours",
-    body: `Cameo court cards, five table themes, card backs in three patterns and six colors, three game speeds, and haptics on ${PLAY.live ? "iPhone and Android phones" : "iPhone"}. Three more designs can only be won: the Plum card back, the Walnut table, and the Crown card back.`,
+    body: `Cameo court cards, eight table themes, card backs in six patterns and ten colors, three game speeds, and haptics on ${PLAY.live ? "iPhone and Android phones" : "iPhone"}. Four more designs can only be won: the Cornflower and Pewter card-back colors, the Black Forest table, and the Binokel card back.`,
     icon: "palette",
   },
   {
@@ -585,7 +596,7 @@ const SCENES: Record<Scene, { label: string; alt: string }> = {
   },
   daily: {
     label: "Daily Deal",
-    alt: "The home screen with today's Daily Deal and Ace's score to beat, an eight-day streak with one day saved by a streak freeze, and your record",
+    alt: "The home screen with today's Daily Deal and Jinx's score to beat, your streak, and your record",
   },
   tutorial: {
     label: "Guided first game",
@@ -634,7 +645,7 @@ function shotsFor(
 }
 
 export const SHOTS: Shot[] = [
-  // iPhone 6.9", upright (2.0 plays upright; the sideways set stays for the hero).
+  // iPhone 6.9", upright (the game plays upright; the sideways set stays for the hero).
   ...shotsFor("iPhone", "iphone", "iphone69p", 1320 / 2868),
   ...shotsFor("iPad", "ipad", "ipad13", 2752 / 2064), // iPad 13"
   ...shotsFor("Mac", "mac", "mac", 2880 / 1800),
@@ -850,14 +861,15 @@ export const SUPPORT_FAQS: Faq[] = [
       (PLAY.live ? "(Not on Apple TV or Android TV.)" : "(Not on Apple TV.)"),
   },
   {
-    question: "How do I get the Plum, Walnut, and Crown designs?",
+    question:
+      "How do I get the Cornflower, Black Forest, Binokel, and Pewter designs?",
     answer:
-      "Win. Three wins against the Easy computer earn the Plum card-back color, three against Medium the Walnut table, and three against Hard the Crown card back. Tap Your Record on the home screen to see the ladder and how close you are. They can't be bought, and the Daily Deal and practice matches (where you used undo) don't count.",
+      "Win. Three wins against Ivy, the Easy computer, earn the Cornflower card-back color, three against Hazel the Black Forest table, and three against Jinx the Binokel card back. Tap Your Record on the home screen to see the ladder and how close you are; the Daily Deal and practice matches (where you used undo) don't count toward it. Your first Daily Deal gold earns the Pewter card-back color. None of them can be bought. Plum, Walnut, and the Crown back, which these wins earned before 2.1, are now free for everyone.",
   },
   {
     question: "Where does the Daily Deal's target score come from?",
     answer:
-      "It's what Ace, the Hard computer, scores playing your seat on the same cards, worked out on your device, so everyone gets the same target. Match or beat it for gold; 85% of it or more is silver, 70% or more bronze.",
+      "It's what Jinx, the Hard computer, scores playing your seat on the same cards, worked out on your device, so everyone gets the same target. Match or beat it for gold; 85% of it or more is silver, 70% or more bronze.",
   },
   {
     question: "I bought Pinochle before it was free. Do I have to pay again?",

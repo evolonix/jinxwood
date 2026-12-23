@@ -104,8 +104,8 @@ export const GAMES: readonly Game[] = [
     price: "Free to try for 14 days",
     priceNote: "One purchase after that. No subscription, no ads.",
     release: {
-      version: "2.0",
-      date: "November 20, 2026",
+      version: "2.1",
+      date: "December 23, 2026",
       firstReleased: "July 31, 2026",
     },
     developer: "Jinxwood Games",
@@ -145,29 +145,19 @@ export const GAMES: readonly Game[] = [
     },
     videos: [
       {
-        title: "Version 2.0 gameplay",
-        url: "https://www.youtube.com/watch?v=sTu4v-9AmuM",
+        title: "Version 2.1 gameplay",
+        url: "https://www.youtube.com/watch?v=x9zxGQ9rns4",
         length: "0:33",
       },
       {
         title: "Now on Google Play",
-        url: "https://www.youtube.com/watch?v=fNI2BRRTUZ4",
+        url: "https://www.youtube.com/watch?v=uKRuMajtadk",
         length: "0:33",
       },
       {
         title: "How to play: the rules in three minutes",
-        url: "https://www.youtube.com/watch?v=KZ47CUTGEIk",
-        length: "3:21",
-      },
-      {
-        title: "The Daily Deal",
-        url: "https://www.youtube.com/watch?v=iOSe9AA31cA",
-        length: "0:33",
-      },
-      {
-        title: "On Apple TV and iPhone Duo",
-        url: "https://www.youtube.com/watch?v=r6DlMwoNE5k",
-        length: "0:34",
+        url: "https://www.youtube.com/watch?v=apjHWXsNtl8",
+        length: "3:12",
       },
     ],
   },

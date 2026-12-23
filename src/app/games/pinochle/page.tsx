@@ -169,7 +169,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Gameplay video — the 2.0 press clip, straight after the hero so the
+      {/* Gameplay video — the 2.1 press clip, straight after the hero so the
           first thing below the fold is the game moving; What's New folds
           under it for returning players. Its end card names the stores, so
           the Google Play cut plays once Play is live (PLAY.live). */}
@@ -177,16 +177,16 @@ export default function Home() {
         <Eyebrow className="mb-3">See it in action</Eyebrow>
         <h2 className="text-3xl sm:text-4xl">Deal, meld, play</h2>
         <p className="mt-4 max-w-2xl text-lg text-parchment-muted">
-          A real hand with the cameo court cards and the new Medallion card
-          back: the deal, the first tricks, and a meld laid down for points.
+          A real hand against Hazel, the Medium computer: the deal, the first
+          tricks, and a meld laid down for points.
         </p>
         <VideoFrame
           src={asset(
             PLAY.live
-              ? "video/pinochle-2.0-preview-play.mp4"
-              : "video/pinochle-2.0-preview.mp4",
+              ? "video/pinochle-2.1-preview-play.mp4"
+              : "video/pinochle-2.1-preview.mp4",
           )}
-          poster={asset("video/pinochle-2.0-preview-poster.webp")}
+          poster={asset("video/pinochle-2.1-preview-poster.webp")}
           label="Gameplay video: a title card, then a hand of two-handed pinochle being dealt, played, and melded against the computer"
           className="mt-10"
         />
