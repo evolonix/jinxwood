@@ -48,10 +48,10 @@ export const RULES_VIDEO = {
   file: "video/pinochle-how-to-play.mp4",
   poster: "video/pinochle-how-to-play-poster.webp",
   captions: "video/pinochle-how-to-play.en.vtt",
-  youtube: "https://www.youtube.com/watch?v=KZ47CUTGEIk",
+  youtube: "https://www.youtube.com/watch?v=apjHWXsNtl8",
   /** ISO 8601 length and publication date, for search engines. */
   duration: "PT3M12S",
-  published: "2026-12-17",
+  published: "2026-12-23",
 } as const;
 
 /* -- Google Play listing (2.0) --------------------------------------------- */

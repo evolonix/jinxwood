@@ -105,7 +105,7 @@ export const GAMES: readonly Game[] = [
     priceNote: "One purchase after that. No subscription, no ads.",
     release: {
       version: "2.1",
-      date: "December 17, 2026",
+      date: "December 23, 2026",
       firstReleased: "July 31, 2026",
     },
     developer: "Jinxwood Games",
@@ -145,8 +145,8 @@ export const GAMES: readonly Game[] = [
     },
     videos: [
       {
-        title: "Version 2.0 gameplay",
-        url: "https://www.youtube.com/watch?v=sTu4v-9AmuM",
+        title: "Version 2.1 gameplay",
+        url: "https://www.youtube.com/watch?v=x9zxGQ9rns4",
         length: "0:33",
       },
       {
@@ -156,7 +156,7 @@ export const GAMES: readonly Game[] = [
       },
       {
         title: "How to play: the rules in three minutes",
-        url: "https://www.youtube.com/watch?v=KZ47CUTGEIk",
+        url: "https://www.youtube.com/watch?v=apjHWXsNtl8",
         length: "3:12",
       },
     ],
